@@ -51,6 +51,12 @@ Open **Command Prompt** or **PowerShell** as **Administrator** and run:
 winget upgrade --all --include-unknown --include-pinned --silent --accept-package-agreements --accept-source-agreements --disable-interactivity
 ```
 
+Mac equivalent:
+```
+brew update && brew upgrade && brew upgrade --cask --greedy && brew cleanup && mas upgrade && sudo softwareupdate --install --all --restart
+```
+Note: You will need mas-cli (brew install mas) installed for the mas upgrade portion to work. Omit --restart if you do not want the Mac to automatically reboot when an OS update requires it.
+
 The command runs to completion with zero user input. Typical duration: **2–10 minutes** depending on the number of upgradable packages and network speed.
 
 ## Flag Reference
